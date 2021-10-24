@@ -20,6 +20,11 @@ __all__ = [
 class EmailSerializer(serializers.Serializer):
     email = serializers.EmailField()
 
+    
+    
+class PhoneSerializer(serializers.Serializer):
+    phone = serializers.CharField(max_length=255)
+    
 
 class PasswordValidateMixin:
     def validate(self, data):
